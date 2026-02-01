@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openrouter/meta-llama/llama-3.1-70b-instruct"
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "port": 18789,
+    "bind": "loopback"
+  },
+  "channels": {
+    "whatsapp": {
+      "selfChatMode": true,
+      "allowFrom": ["+1234567890"]
+    }
+  }
+}

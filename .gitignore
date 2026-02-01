@@ -1,0 +1,18 @@
+# OpenClaw
+.openclaw/
+.openclaw-*/
+
+# Screenshots (keep folder, ignore specific if needed)
+screenshots/*.tmp
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
